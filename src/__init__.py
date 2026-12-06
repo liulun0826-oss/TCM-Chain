@@ -1,1 +1,0 @@
-"""DiNSR benchmark implementation."""
